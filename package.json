@@ -59,7 +59,7 @@
     "@release-it/conventional-changelog": "^9.0.4",
     "@strapi/admin": "^5.6.0",
     "@strapi/content-manager": "^5.6.0",
-    "@strapi/sdk-plugin": "^5.2.8",
+    "@strapi/sdk-plugin": "^6.1.1",
     "@strapi/strapi": "^5.6.0",
     "@strapi/typescript-utils": "^5.6.0",
     "@types/dlv": "^1.1.5",
