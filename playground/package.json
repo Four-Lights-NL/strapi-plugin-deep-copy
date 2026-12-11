@@ -14,10 +14,10 @@
   "dependencies": {
     "@fourlights/strapi-plugin-deep-copy": "file:..",
     "@fourlights/strapi-plugin-deep-populate": "^1.5.0",
-    "@strapi/plugin-users-permissions": "5.8.0",
-    "@strapi/strapi": "5.8.0",
+    "@strapi/plugin-users-permissions": "5.65.0",
+    "@strapi/strapi": "5.65.0",
     "better-sqlite3": "11.5.0",
-    "nypm": "^0.4.1",
+    "nypm": "^0.6.12",
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
     "react-router-dom": "^6.0.0",
